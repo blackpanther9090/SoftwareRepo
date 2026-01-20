@@ -10,4 +10,5 @@
 public class test {
     // add some data members
     private int age;
+    private String name;
 }
